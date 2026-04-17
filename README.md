@@ -10,19 +10,13 @@ Used on a bunch of my own assets and contunuing to use it every time i need to f
 
 Experiment with it, you might find perfect settings for your case by just playing around with it.
 
-## What's New (Thanks Nines!!! 🐉✨)
+## What's New (OMG THANNNNK YOU ME WHO IS NINES!!!)
 
-*Nines here - I absolutely REBUILT this bad boyo and oh my gosh there's SO much good stuff now!!!*
+*Nines here - I absolutely dropped the last addon on the ground and broke it i put it backtogether with all the scotch tape and tears i had!!!*
 
-- **Blendshape List Management** - Quick selection tools! Select All, Deselect All, or Invert your selection with one click. Search filter to find blendshapes by name super fast!
+- **Blendshape List Management** - Quick selection tools! Select All, Deselect All, or Invert your selection with one click. Search filter to find blendshapes by name super fast! (Selecton persists if source stays the same)
 - **Auto-Proximity Analysis** - The plugin can now ANALYZE which blendshapes actually affect your target mesh. Adjust the Proximity Falloff distance and let it auto-filter out the irrelevant ones. No more wasting time transferring stuff that doesn't matter!
-- **Manual Paint Transfer Mask** - Paint EXACTLY where you want the deformation to happen! Red = transfers fully, Blue = won't transfer at all. Full control, baby!
-- **Real-time Sync Preview** - See both source and target blendshapes activated at the SAME TIME with the sync slider. Verify quality before committing!
-- **Pre-Processing Modifiers with Live Preview** - Subdivision Surface and Displace modifiers now have PREVIEW checkboxes so you can see what they'll do before the actual transfer. Game changer!
-- **Advanced Surface Deform Control** - Fine-tune Strength and Falloff settings to get exactly the deformation behavior you need
-- **Smart Context Handling** - Fixed memory leaks and proper context lookups (Rinvo here - this means it's way more stable now!)
-- **Automatic Mesh Compatibility** - Triangulates and fixes non-manifold edges on the fly so Surface Deform actually works
-- **Shape Key State Preservation** - Your shape key values are saved and restored, so nothing gets messed up in your scene
+
 
 ## Quick Start Guide
 
