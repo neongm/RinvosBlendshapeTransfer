@@ -44,7 +44,7 @@ You can find the Blendshape Transfer panel in the **3D Viewport > Sidebar (Press
 * **"Surface Deform binding failed. Check mesh topology."**
   Blender's Surface Deform modifier requires manifold geometry to bind correctly. If your source mesh has extremely bad topology, loose edges, or non-manifold geometry in the area of intersection, the bind may fail.
 * **Source/Target missing form list?**
-  Ensure both the Source and Target are strictly "Mesh" type objects.
+  Ensure both the Source and Target are strictly "Mesh" type objects. I think i prevented those kinds of items from being selected
 
 ##  Links and Credits
 
