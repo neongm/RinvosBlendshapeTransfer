@@ -1,0 +1,9 @@
+schema_version = "1.0.0"
+id = "rinvos_blendshape_transfer"
+version = "0.6.0"
+name = "Rinvo's Blendshape Transfer"
+tagline = "Transfer blendshapes from one object to another using Surface Deform"
+maintainer = "Rinvo+9z"
+type = "add-on"
+blender_version_min = "5.1.1"
+license = ["SPDX:GPL-3.0-or-later"]
